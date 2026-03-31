@@ -1,5 +1,5 @@
 
-# 🧾] Open Source Audit Project — Git
+#  Open Source Audit Project — Git
 
 ##  Student Details
 - **Name:** Adhya Sparsh  
